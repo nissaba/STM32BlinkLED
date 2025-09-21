@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "swiftCompiler": {
+    "extraCLIOptions": [
+      "-enable-experimental-feature", "Embedded",
+      "-Xfrontend", "-mergeable-symbols",
+      "-Xfrontend", "-disable-stack-protector",
+      "-Xclang-linker", "-nostdlib",
+    ]
+  },
+  "linker": {
+    "extraCLIOptions": [
+      "-T", "stm32f4.ld",
+      "-e", "_start_elf",
+      "-Lllvm-toolchain/lib/clang-runtimes/arm-none-eabi/armv7m_soft_fpv4_sp_d16_exn_rtti/lib",
+      "-lc",
+      "-lclang_rt.builtins",
+    ]
+  }
+}

@@ -11,3 +11,5 @@ elf2hex.py
 /llvm-toolchain
 Package.resolved
 /Test
+
+Tests/
